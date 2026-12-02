@@ -10,8 +10,8 @@ Aspiring Python Full Stack Developer
 
 Connect With Me
 
-- 📧 [Email] (ponkumydhili14@gmail.com)
-- 💼 [LinkedIn] (https://linkedin.com/in/mydhili-ponku-7b8333369)
+- 📧 Email :ponkumydhili14@gmail.com
+- 💼 LinkedIn : https://linkedin.com/in/mydhili-ponku-7b8333369
 
 Thank you for visiting my profile! 😊
 
